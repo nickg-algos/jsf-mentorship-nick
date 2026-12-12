@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Data and results are rebuilt by code and never committed
+data/raw/*
+data/processed/*
+results/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!results/.gitkeep
+
+# Secrets: API keys live in .env and are never committed
+.env
+*.key
+
+# Notebook checkpoints and operating system files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
