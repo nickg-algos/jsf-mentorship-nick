@@ -1,0 +1,1 @@
+these 7 were picked now only because they survived and we know they did well historically. this is a classic sign of survivorship bias and blatant hindsight. this could hurt a backtest because runs that are run on these assets historically will do well due to having survived and grown historically and we can not say that these assets will continue to do that. 

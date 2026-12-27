@@ -1,0 +1,39 @@
+# Your rulings on flagged rows. One line each. The pipeline applies and logs them.
+# action: real    = you checked it, the move happened, leave it alone
+#         correct = the row is wrong, use the verified traded close in value
+# reason must say how you checked. Lines starting with a hash are ignored. Examples:
+# SPY,2020-03-16,real,,Covid crash - same move on a second source and in the news
+# STW,2021-05-04,correct,64.12,bad print - second source shows 64.12
+name,session,action,value,reason
+SPY,2020-03-09,real,,checked against second source file: move ours -7.81% theirs -7.81%
+SPY,2020-03-12,real,,checked against second source file: move ours -9.57% theirs -9.57%
+SPY,2020-03-13,real,,checked against second source file: move ours +8.55% theirs +8.55%
+SPY,2020-03-16,real,,checked against second source file: move ours -10.94% theirs -10.94%
+SPY,2020-03-24,real,,checked against second source file: move ours +9.06% theirs +9.06%
+SPY,2020-04-06,real,,checked against second source file: move ours +6.72% theirs +6.72%
+SPY,2025-04-09,real,,checked against second source file: move ours +10.50% theirs +10.50%
+QQQ,2020-03-12,real,,checked against second source file: move ours -9.17% theirs -9.17%
+QQQ,2020-03-16,real,,checked against second source file: move ours -11.98% theirs -11.98%
+QQQ,2025-04-09,real,,checked against second source file: move ours +12.00% theirs +12.00%
+TLT,2020-03-20,real,,checked against second source file: move ours +7.52% theirs +7.52%
+GLD,2025-10-21,real,,checked against second source file: move ours -6.43% theirs -6.43%
+GLD,2026-01-30,real,,checked against second source file: move ours -10.27% theirs -10.27%
+STW,2020-03-09,real,,checked against tradingview data
+STW,2020-03-12,real,,checked against tradingview data
+STW,2020-03-16,real,,checked against tradingview data
+STW,2020-03-18,real,,checked against tradingview data
+STW,2023-05-09,real,,checked against tradingview data
+STW,2023-05-10,real,,checked against tradingview data
+STW,2023-05-11,real,,checked against tradingview data
+STW,2024-11-12,real,,checked against tradingview data
+STW,2022-01-06,real,,checked against tradingview data
+BTC,2018-11-20,real,,checked against Bitstamp: their volume was 11.8x usual
+BTC,2019-04-02,real,,checked against Bitstamp: move ours +18.49% theirs +18.45%
+BTC,2020-03-12,real,,checked against Bitstamp: move ours -38.81% theirs -38.98% and their volume was 9.4x usual
+BTC,2020-03-13,real,,checked against Bitstamp: their volume was 8.6x usual
+BTC,2021-02-08,real,,checked against Bitstamp: move ours +19.49% theirs +19.45%
+ETH,2018-11-20,real,,checked against Bitstamp: their volume was 11.2x usual
+ETH,2020-03-12,real,,checked against Bitstamp: move ours -43.32% theirs -43.76%
+ETH,2021-01-03,real,,checked against Bitstamp: move ours +26.46% theirs +26.27%
+ETH,2021-05-19,real,,checked against Bitstamp: move ours -27.61% theirs -27.62%
+ETH,2021-05-24,real,,checked against Bitstamp: move ours +26.27% theirs +26.37%
